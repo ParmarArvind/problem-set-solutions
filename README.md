@@ -203,6 +203,7 @@
 | [0445-add-two-numbers-ii](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0445-add-two-numbers-ii) |
 | [0877-stone-game](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0877-stone-game) |
 | [0952-largest-component-size-by-common-factor](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0952-largest-component-size-by-common-factor) |
+| [1201-ugly-number-iii](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/ParmarArvind/problem-set-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ParmarArvind/problem-set-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -211,6 +212,7 @@
 |  |
 | ------- |
 | [0952-largest-component-size-by-common-factor](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0952-largest-component-size-by-common-factor) |
+| [1201-ugly-number-iii](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/ParmarArvind/problem-set-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ParmarArvind/problem-set-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -385,6 +387,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1201-ugly-number-iii](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1201-ugly-number-iii) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1631-path-with-minimum-effort](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1631-path-with-minimum-effort) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ParmarArvind/problem-set-solutions/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -585,6 +588,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1201-ugly-number-iii) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -615,4 +619,20 @@
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
