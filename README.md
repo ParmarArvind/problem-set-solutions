@@ -247,6 +247,7 @@
 | [1092-shortest-common-supersequence](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [1844-replace-all-digits-with-characters](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1844-replace-all-digits-with-characters) |
 ## Two Pointers
 |  |
 | ------- |
