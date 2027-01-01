@@ -391,6 +391,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0278-first-bad-version](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0700-search-in-a-binary-search-tree) |
@@ -645,4 +646,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1201-ugly-number-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ParmarArvind/problem-set-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
