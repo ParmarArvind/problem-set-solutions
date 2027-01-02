@@ -73,6 +73,7 @@
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1331-rank-transform-of-an-array](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/ParmarArvind/problem-set-solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/ParmarArvind/problem-set-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3866-first-unique-even-element](https://github.com/ParmarArvind/problem-set-solutions/tree/master/3866-first-unique-even-element) |
@@ -252,6 +253,7 @@
 | [1092-shortest-common-supersequence](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/ParmarArvind/problem-set-solutions/tree/master/1844-replace-all-digits-with-characters) |
 ## Two Pointers
 |  |
